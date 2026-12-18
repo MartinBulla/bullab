@@ -1,7 +1,7 @@
 ---
 layout: page
 title: avian morphology and evolution
-description: Why do birds differ so much in size and shape across the globe?
+description: why do birds differ so much in size and shape across the globe?
 img: assets/img/avian_morphology.webp
 importance: 10
 category: science

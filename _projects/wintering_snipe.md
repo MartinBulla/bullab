@@ -1,7 +1,7 @@
 ---
 layout: page
 title: wintering snipe
-description: How do Common Snipe find food and shelter when snow covers the mountains?
+description: how do Common Snipe find food and shelter when snow covers the mountains?
 img: assets/img/snipe_spring.webp
 importance: 7
 category: science

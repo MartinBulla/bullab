@@ -1,7 +1,7 @@
 ---
 layout: page
 title: passerine song
-description: Why do some songbirds sing at a higher pitch or produce more complex songs than others?
+description: why do some songbirds sing at a higher pitch or produce more complex songs than others?
 img: assets/img/song.jpg
 importance: 3
 category: science

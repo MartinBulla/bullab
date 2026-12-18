@@ -1,7 +1,7 @@
 ---
 layout: page
 title: timing of nest outcomes
-description: At what time of day do shorebird eggs hatch, chicks leave the nest and nests fail?
+description: at what time of day do shorebird eggs hatch, chicks leave the nest and nests fail?
 img: assets/img/SemipalmatedSandpiper.jpg
 importance: 5
 category: science

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: clocks of red knots
-description: How long is a Red Knot’s internal day when there is no sunrise or sunset?
+description: how long is a Red Knot’s internal day when there is no sunrise or sunset?
 img: assets/img/red_knot.jpg
 importance: 6
 category: science

@@ -12,3 +12,22 @@
       height: 180px;
    }
 }
+
+.project-page article h4 {
+  border-top: 1px solid var(--global-divider-color);
+  margin: 2rem 0 1rem;
+  padding-top: 1rem;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.project-page article h5 {
+  margin: 1.75rem 0 0.5rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.project-page article h4 + h5 {
+  margin-top: 0;
+}

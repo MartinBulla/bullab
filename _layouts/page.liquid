@@ -8,7 +8,7 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post{% if page.collection == 'projects' %} project-page{% endif %}">
   <header class="post-header">
     <h4 class="post-title">{{ page.title }}</h4>
     <p class="post-description">{{ page.description }}</p>

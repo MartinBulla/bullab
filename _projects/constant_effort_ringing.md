@@ -1,7 +1,7 @@
 ---
 layout: page
 title: constant-effort ringing
-description: How do bird numbers and breeding success change from year to year in Orlické Záhoří?
+description: how do bird numbers and breeding success change from year to year in Orlické Záhoří?
 img: assets/img/ces_wing.webp
 importance: 8
 category: science

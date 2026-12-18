@@ -1,7 +1,7 @@
 ---
 layout: page
 title: escape distances
-description: How close can a person get before a bird takes flight?
+description: how close can a person get before a bird takes flight?
 img: assets/img/FID.png
 importance: 2
 category: science
