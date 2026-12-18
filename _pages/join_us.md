@@ -13,20 +13,15 @@ toc:
 
 ---
 
-##### data scientist
-We plan to recruit a **data scientist** to join **bullab**. We will post the job description and application details here when the position opens. To express interest in the meantime, [email us](mailto:bullab@fzp.czu.cz).
+##### postdoctoral and research opportunities
 
-***
+**Data scientist.** We plan to recruit a data scientist to join **bullab**. We expect to post the job description and application details here in January or February 2027. To express interest in the meantime, [email us](mailto:bullab@fzp.czu.cz).
 
-##### university-wide funding call
-Interested in developing an independent research programme at the Czech University of Life Sciences Prague? [Get in touch](mailto:bullab@fzp.czu.cz) to discuss the university-wide call and how your research could complement ours.
+**University-wide funding call.** Interested in developing your own research programme at **bullab** through CZU’s university-wide funding call? [Get in touch](mailto:bullab@fzp.czu.cz) to discuss the call’s requirements and how your research could complement ours.
 
-***
+**Postdoctoral fellowships.** We welcome postdoctoral researchers with their own funding. We are also happy to develop a fellowship proposal with you, including applications for Marie Skłodowska-Curie Postdoctoral Fellowships.
 
-##### postdoctoral opportunities
-**bullab** welcomes postdoctoral researchers with their own funding. We are also happy to develop a fellowship proposal with you, including applications for Marie Skłodowska-Curie Postdoctoral Fellowships.
-
-To discuss a postdoc with us, please email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with the subject **postdoc_name-surname**. Attach **one PDF** (under 10 MB) named **postdoc_name-surname.pdf** containing the following items.
+To discuss a fellowship or a postdoc with your own funding, please email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with the subject **postdoc_name-surname**. Attach **one PDF** (under 10 MB) named **postdoc_name-surname.pdf** containing the following items.
 
 - Motivation letter (max 1 page up to 550 words) emphasising your fit with BULLAB.
 - Key contributions (max 1 page up to 550 words) highlighting how your research contributed to general scientific knowledge.
@@ -36,7 +31,11 @@ To discuss a postdoc with us, please email [bullab@fzp.czu.cz](mailto:bullab@fzp
 ***
 
 ##### PhD opportunities
-**bullab** welcomes prospective PhD students with their own funding, including [Fulbright scholarships](https://fulbright.gov.cz/en/). We currently have no funded PhD positions available. If you have a project in mind, [email us](mailto:bullab@fzp.czu.cz) with a brief description of your research interests, experience and funding plans. We can discuss project fit and possible sources of support.
+**bullab** welcomes prospective PhD students with their own funding, including [Fulbright scholarships](https://fulbright.gov.cz/en/). We currently have no funded PhD positions available.
+
+**PhD funding for Mexican citizens.** We particularly encourage Mexican citizens interested in pursuing a PhD with us to explore [SECIHTI scholarships for postgraduate study abroad](https://www.secihti.mx/convocatoria_categoria/becas-al-extranjero/). We would be happy to discuss a project with you ahead of the next call.
+
+If you have a project in mind, [email us](mailto:bullab@fzp.czu.cz) with a brief description of your research interests, experience and funding plans. We can discuss project fit and possible sources of support.
 
 ***
 
