@@ -3,7 +3,7 @@ layout: page
 title: incubation
 description: Comparing incubation rhythms and other incubation related traits.
 img: assets/img/sesa_inc.jpg
-importance: 1
+importance: 4
 category: science
 toc:
     sidebar: left

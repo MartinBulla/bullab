@@ -3,7 +3,7 @@ layout: page
 title: science on science
 description: SOS = Science on Science to Save Our Scientists
 img: assets/img/prof_pic_rect.jpg
-importance: 0
+importance: 1
 category: science
 ---
 
