@@ -12,3 +12,5 @@ Common Snipe (*Gallinago gallinago*) probe soft ground for food. What happens wh
 In Orlické Záhoří, Czechia, we combine GPS tracking with field observations and camera traps to study where snipe spend the winter and how they use mountain springs for food and shelter.
 
 We also monitor breeding birds at our [constant-effort ringing site]({{ "/projects/constant_effort_ringing/" | relative_url }}) in Orlické Záhoří.
+
+*Mountain spring photograph by Martin Bulla.*
