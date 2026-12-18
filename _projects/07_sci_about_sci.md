@@ -1,13 +1,13 @@
 ---
 layout: page
 title: science on science
-description: SOS = Science on Science to Save Our Scientists
+description: How do scientists test published claims and decide which research to fund?
 img: assets/img/prof_pic_rect.jpg
 importance: 1
 category: science
 ---
 
-Who decides which ideas get funded? And once a study is published, how well do its conclusions stand up to scrutiny?
+**SOS = Science on Science to Save Our Scientists**
 
 #### What we’re working on now
 

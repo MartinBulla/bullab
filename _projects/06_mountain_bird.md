@@ -1,7 +1,7 @@
 ---
 layout: page
 title: mountain birds
-description: How do bird communities change with elevation, and do the same patterns emerge on different mountains?
+description: How do bird communities change with elevation across different mountains?
 img: assets/img/mountain_bird.jpg
 importance: 9
 category: science

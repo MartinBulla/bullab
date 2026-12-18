@@ -1,12 +1,14 @@
 ---
 layout: page
 title: escape distances
-description: Global avian flight initiation distances.
+description: How close can a person get before a bird takes flight?
 img: assets/img/FID.png
 importance: 2
 category: science
 ---
 
-With an international and diverse team of collaborators interested in avian fear responses and escape behavior, we are creating a [global and open-source database](https://sites.lifesci.ucla.edu/avian-flight-initiation-distances/) on escape distances of birds. 
+Imagine walking towards a bird. At what distance does it fly away? We call this its *flight initiation distance*. With colleagues around the world, we are building an [open database of escape distances](https://sites.lifesci.ucla.edu/avian-flight-initiation-distances/) to understand why that distance varies among species, places and encounters.
 
-We aim to predict how bird species  respond to anthropogenic disturbance across taxonomic groups, accross the globe, and various contexts, having important implications for current wildlife conservation efforts.
+Even within a city, the answer can depend on who is approaching. In [a study of European urban birds](https://doi.org/10.1002/pan3.70226), birds fled sooner when approached by women than by men. We also study how [the length of time a species has lived in cities](https://doi.org/10.1186/s12915-025-02427-0) relates to its response to people.
+
+What does staying put tell us about a bird’s prospects? We explore that question in [our work on behavioural tolerance and conservation](https://doi.org/10.1111/cobi.70432).
