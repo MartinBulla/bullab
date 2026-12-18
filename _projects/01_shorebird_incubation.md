@@ -15,7 +15,7 @@ toc:
 
 In some shorebird pairs, parents take turns on a regular daily schedule. In others, the timing of the changeover shifts from one day to the next.
 
-With colleagues around the world, we compared incubation rhythms within and across species. Our [study in *Nature*](https://doi.org/10.1038/nature20563) linked this variation to seasonal light conditions at different latitudes and to how birds avoid attracting predators to their nests. [Read how the collaboration began](https://ecoevocommunity.nature.com/posts/13472-bringing-chronobiology-into-the-wild).
+With colleagues around the world, we compared incubation rhythms within and across species. Our [study in *Nature*](https://doi.org/10.1038/nature20563) linked this variation to seasonal light conditions at different latitudes and to how birds avoid attracting predators to their nests. [Read how the collaboration began](https://communities.springernature.com/posts/bringing-chronobiology-into-the-wild).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -36,11 +36,11 @@ Do parents match each other’s shifts? We compare male and female incubation bo
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/sh_inc_04-cor.png" title="cor" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/sh_inc_04-cor.png" alt="Female versus male incubation bout lengths in hours, grouped by study population" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Preliminary results suggest that where females take longer shifts, males tend to do so too.
+    Each panel shows a shorebird population. Most lines slope upwards, meaning that longer male incubation bouts tend to be paired with longer female bouts. Orange lines show the opposite pattern. The dotted diagonal marks equal bout lengths. These results are preliminary.
 </div>
 
 
@@ -56,17 +56,6 @@ A lone parent must leave the eggs to feed. We compare how single parents schedul
 <div class="caption">
     Study sites for single-parent incubation, coloured by species.
 </div>
-
-#### Egg turning
-
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/egg_turning.jpg" title="eggs" class="img-fluid rounded z-depth-1" %}
-  </div>
-
-</div>
-
-We use cameras and egg loggers fitted with several sensors to study how birds turn their eggs and how turning patterns relate to embryo development and hatching success.
 
 #### ZOO EGG
 
