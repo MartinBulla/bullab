@@ -46,18 +46,15 @@ We aim to help you prepare for a scientific career and develop a thesis that cou
 ##### how to apply
 {: #how-to-apply }
 
-Email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with **one PDF under 10 MB**. Replace `name-surname` with your own name and use the email subject as the filename, adding `.pdf`.
+Email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with **one PDF under 10 MB**. Use the same name for the email subject and the PDF, adding `.pdf` to the filename.
 
-| Position | Email subject | Academic referees |
-| --- | --- | --- |
-| Postdoc | `postdoc_name-surname` | 3 |
-| PhD | `phd_name-surname` | 2 |
-| Master’s | `ms_name-surname` | 2 |
-| Bachelor’s | `bc_name-surname` | 2 |
+For **unsolicited applications**, use `postdoc_name-surname`, `phd_name-surname`, `ms_name-surname` (master’s) or `bc_name-surname` (bachelor’s). Replace `name-surname` with your own name.
+
+For **advertised positions**, use the year and position code given in the advert, for example `2027_data-scientist_name-surname`.
 
 Include the following in your PDF.
 
 - **Motivation letter** (up to 1 page and 550 words). Describe your research interests and how they fit with **bullab**. For PhD and postdoctoral applications, outline your funding plans.
 - **CV** (up to 2 pages). Include relevant work and field experience, selected publications and other contributions such as code, websites, apps, teaching or invited talks.
-- **Contact details for academic referees** as indicated above.
+- **Contact details for two academic referees**.
 - **Postdocs only** (up to 1 additional page and 550 words). Describe your key research contributions and how they advanced scientific understanding.
