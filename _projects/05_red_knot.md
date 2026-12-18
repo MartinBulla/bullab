@@ -1,10 +1,14 @@
 ---
 layout: page
 title: clocks of red knots
-description: Finding the period of red knot internal clock and how that manifests in social and natural environment.
+description: How long is a Red Knot’s internal day when there is no sunrise or sunset?
 img: assets/img/red_knot.jpg
-importance: 5
+importance: 6
 category: science
 ---
 
-To investigate the internal clock of red knots, we caught red knots in the wild and brought them into the shorebird experimental facilities at <a href='https://www.nioz.nl/en/expertise/wadden-delta-research-centre/facilities-technology/labs-special-facilities/shorebird-experiment-facility'>NIOZ</a>). We then screened the behaviour of single individuals housed in indoor aviaries under constant dim light and constant temperature and hence shielded from environmental and social cues.
+A bird that becomes active at the same time each morning could be responding to dawn or following an internal clock. How can we tell the two apart?
+
+At the shorebird research facility of the [Royal Netherlands Institute for Sea Research (NIOZ)](https://www.nioz.nl/en), we monitored wild-caught Red Knots individually in indoor aviaries. We kept the light dim and the temperature constant, removing daily changes in light and temperature as well as cues from other birds.
+
+By tracking when each bird became active over successive days, we could estimate the length of its internal cycle.

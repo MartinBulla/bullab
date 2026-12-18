@@ -2,7 +2,7 @@
 layout: about
 title: home
 permalink: /
-subtitle:  <a href='https://www.nature.com/articles/nature20563'>Biorhythms</a>, <a href='https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13662'>macroecology & evolution</a>, <a href='https://osf.io/profile/'>open science</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>.
+subtitle: <a href='https://doi.org/10.1038/s41559-026-03208-w'>Biorhythms</a>, <a href='https://doi.org/10.64898/2026.08.04.742837'>macroecology &amp; evolution</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>, <a href='https://doi.org/10.1073/pnas.2623433123'>science on science</a>, <a href='https://doi.org/10.5281/zenodo.23217944'>open science</a>.
 
 profile:
   align: right
@@ -26,8 +26,10 @@ social: false  # includes social icons at the bottom of the page
 
 ---
 
-**bullab** is a newly founded research group at <a href='https://www.fzp.czu.cz/en/'>Faculty of Environmental Sciences</a>, Czech University of Life Sciencess Prague, exploring global patterns and evolution of traits along with local adaptations. 
+**bullab** is a research group at the <a href='https://www.fzp.czu.cz/en/'>Faculty of Environmental Sciences</a>, Czech University of Life Sciences Prague.
 
-We focus on <a href='https://doi.org/10.1093/beheco/art098'>reproduction</a>, <a href='https://www.nature.com/articles/s41467-023-37936-5'>fear</a>, and <a href='https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13662'>song</a>, all tied together by a common thread: <a href='https://www.nature.com/articles/nature20563'>biorhythms</a>.
+We study how animal traits evolve, vary across the globe and adapt to local conditions. Our work on animal behaviour connects <a href='https://doi.org/10.1111/ibi.13069'>reproduction</a>, <a href='https://doi.org/10.1002/pan3.70226'>fear</a>, and <a href='https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13662'>song</a> through <a href='https://www.nature.com/articles/nature20563'>biorhythms</a>.
 
-Our work is currently supported by the faculty’s Research Excellence in Environmental Sciences (REES) programme.
+**[Science on science]({{ "/projects/07_sci_about_sci/" | relative_url }})** is at the heart of our work. How much do conclusions depend on [who analyses the data](https://doi.org/10.32942/X2GG62)? How well do [grant scores distinguish the highest-rated proposals](https://doi.org/10.1073/pnas.2623433123)?
+
+Our work is currently supported by the faculty’s [Research Excellence in Environmental Sciences (REES)](https://www.fzp.czu.cz/cs/r-6897-veda-a-vyzkum/r-21905-rees) programme.

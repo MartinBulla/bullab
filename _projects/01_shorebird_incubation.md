@@ -1,9 +1,9 @@
 ---
 layout: page
-title: incubation
-description: Comparing incubation rhythms and other incubation related traits.
+title: shorebird incubation
+description: How do shorebirds divide the work of keeping their eggs warm?
 img: assets/img/sesa_inc.jpg
-importance: 1
+importance: 4
 category: science
 toc:
     sidebar: left
@@ -11,10 +11,11 @@ toc:
     max_level: 4
 ---
 
-#### Shorebird incubation
-We are leading a comparative project bringing together shorebirdologists from various parts of the Globe to explore the diversity of shorebird incubation rhythms.
+#### Sharing incubation
 
-First, we collected data on biparentally incubating shorebirds and showed unexpected between- and within-species diversity of incubation rhythms and that latitudinal cline in diel-light changes and anti-predation strategy of the species shape the rhythms (see <a href='http://rdcu.be/mUso'>the paper</a> and <a href='https://ecoevocommunity.nature.com/posts/13472-bringing-chronobiology-into-the-wild'>the blog-post on how this came to be</a>). 
+In some shorebird pairs, parents take turns on a regular daily schedule. In others, the timing of the changeover shifts from one day to the next.
+
+With colleagues around the world, we compared incubation rhythms within and across species. Our [study in *Nature*](https://doi.org/10.1038/nature20563) linked this variation to seasonal light conditions at different latitudes and to how birds avoid attracting predators to their nests. [Read how the collaboration began](https://communities.springernature.com/posts/bringing-chronobiology-into-the-wild).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -28,42 +29,30 @@ First, we collected data on biparentally incubating shorebirds and showed unexpe
     </div>
 </div>
 <div class="caption">
-    Left - map depicts study sites color-coded according to genera.  Middle - example of incubation rhythms. Right - Evolutionary change in a period of a rhythm and in a median incubation bout length.
+    From left to right, the figures show study sites coloured by genus, examples of incubation rhythms, and the evolution of rhythm periods and median incubation bout lengths.
 </div>
 
-Second, we are further exploring the data on biparental shorebirds to reveal between-sex differences as well as within-pair variability in incubation. 
+Do parents match each other’s shifts? We compare male and female incubation bouts within pairs and across species. We also study [what happens when one parent is temporarily absent](https://doi.org/10.3389/fevo.2019.00093).
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/sh_inc_04-cor.png" title="cor" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/sh_inc_04-cor.png" alt="Female versus male incubation bout lengths in hours, grouped by study population" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Preliminary results show that across individuals and species incubation bouts of ♀️ and ♂️ largely positively correlate.
+    Each panel shows a shorebird population. Most lines slope upwards, meaning that longer male incubation bouts tend to be paired with longer female bouts. Orange lines show the opposite pattern. The dotted diagonal marks equal bout lengths. These results are preliminary.
 </div>
 
 
-Third, we are collecting data on uniparentally incubating shorebirds to reveal the variability of uniparental incubation rhythms and explore how such rhythms are constrained.
+#### Incubating alone
+
+A lone parent must leave the eggs to feed. We compare how single parents schedule these breaks and what limits the time they can spend away. Some shorebirds that usually share incubation can even [switch to incubating alone](https://doi.org/10.1038/s41598-017-13005-y).
+
 <div class="row justify-content-md-center">
     <div class="col-sm-9">
         {% include figure.liquid path="assets/img/sh_inc_05-map.png" title="map" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    The map depicts sites where data on given species (color) were collected.
+    Study sites for single-parent incubation, coloured by species.
 </div>
-
-#### Egg turning
-
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/egg_turning.jpg" title="eggs" class="img-fluid rounded z-depth-1" %}
-  </div>
-
-Using multisensory egg-loggers and cameras, we study how birds turn their eggs—and what different egg-turning behaviors mean for embryo development and hatching success.
-
-#### ZOO EGG
-
-Martin Sládeček i helping ZOOs to optimise their use of incubators by utilising their long-term data updated with new insights from multisensory egg-loggers and cameras. 
-
-Martin is developing and app for smooth data entry and a program that will guide the animal care takers. As such the project will not only help to ZOOs but digitize the readily available data on artificial incubation.

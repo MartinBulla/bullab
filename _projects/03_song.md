@@ -1,14 +1,14 @@
 ---
 layout: page
 title: passerine song
-description: Global patterns & evolution of passerine song
+description: Why do some songbirds sing at a higher pitch or produce more complex songs than others?
 img: assets/img/song.jpg
 importance: 3
 category: science
 ---
 
-We are co-leading a comparative project within which we investigate global patterns and evolution of passerine song. Peter Mikula collected song recordings from open song libraries and extract peak song frequency and song complexity.
+Peter Mikula collected recordings from open sound archives to compare songs across passerine species. We study two features of these songs, the frequency at which most sound energy is concentrated and the complexity of the song.
 
-We then used the peak song frequency to reveal a lack of support for the acoustic adaptation hypothesis (see <a href='https://doi.org/10.1111/ele.13662'>the paper</a> 
+Does singing in dense vegetation favour lower frequencies? Our [global comparison of song frequencies](https://doi.org/10.1111/ele.13662) found little support for the idea that habitat explains differences in pitch among species.
 
-Second, we are currently investigating the distribution and drivers of the song complexity of passerines.
+In our [preprint on song complexity](https://doi.org/10.64898/2026.08.04.742837), we explore how complexity varies around the world and how it has evolved across the avian family tree.

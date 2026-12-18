@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Grammer School Zahori
+title: School visit in Orlické Záhoří
 description: 
 img: assets/img/outreach/25_OZ_05.jpg
 importance: 1
 category: outreach
 ---
 
-We are ringing birds since 2005 at Trckova, Orlicke Zahori, to investigate the migration and breeding phenology of local populations. On 2025-06-26 the local grammer school visited the field site to learn about birds and science.
+Míla established the [constant-effort ringing site]({{ "/projects/constant_effort_ringing/" | relative_url }}) in Orlické Záhoří in 2004. On 26 June 2025, pupils from the local school visited the site to learn how we study birds.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -21,7 +21,7 @@ We are ringing birds since 2005 at Trckova, Orlicke Zahori, to investigate the m
     </div> 
 </div>
 <div class="caption">       
-    Morning at the field siete. On the left, before sunrise. Middle, during sunrise. Right, mistnets ready.
+    Morning at the field site. On the left, before sunrise. Middle, during sunrise. Right, mistnets ready.
 </div>
 
 <div class="row">
