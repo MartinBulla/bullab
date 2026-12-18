@@ -143,7 +143,7 @@
     <!-- Journal/Book title and date -->
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
-    {% if entry.type == 'article' %}
+    {% if entry.journal and entry.journal != blank %}
       {% capture entrytype %}
         <em>{{ entry.journal }}</em>
       {% endcapture %}
@@ -181,7 +181,7 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}
-      {{ entrytype }}{% if entrytype_text != "" and entryyear != "" %},
+      {{ entrytype }}{% if entrytype_text != '' and entry.year and entry.year_show != 'false' %},
       {% endif %}
       {{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">

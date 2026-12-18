@@ -691,13 +691,6 @@ footer.sticky-bottom {
     li {
       margin-bottom: 1rem;
 
-      // Show Fig. 1a in the thumbnail.
-      .preview[src$="/Bulla_et_al_2026_PNAS.webp"] {
-        aspect-ratio: 1222 / 608;
-        object-fit: cover;
-        object-position: left center;
-      }
-
       .abbr {
         margin-bottom: 0.5rem;
 
