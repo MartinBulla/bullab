@@ -618,6 +618,12 @@ footer.sticky-bottom {
 // Projects
 
 .projects {
+  .team-portrait {
+    aspect-ratio: 5 / 7;
+    object-fit: cover;
+    filter: grayscale(100%);
+  }
+
   a {
     text-decoration: none;
 
