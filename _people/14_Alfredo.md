@@ -5,7 +5,7 @@ description: researcher
 img: assets/img/team_Alfredo.jpg
 portrait: true
 # Photo source: https://www.cnc.uc.pt/en/people/a-sanchez-tojar
-importance: 14
+importance: 7
 redirect: https://www.cnc.uc.pt/en/people/a-sanchez-tojar
 category: bullab global
 ---
