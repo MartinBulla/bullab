@@ -31,11 +31,11 @@ To discuss a fellowship or a postdoc with your own funding, please email [bullab
 ***
 
 ##### PhD opportunities
-**bullab** welcomes prospective PhD students with their own funding, including [Fulbright scholarships](https://fulbright.gov.cz/en/). We currently have no funded PhD positions available.
 
-**PhD funding for Mexican citizens.** We particularly encourage Mexican citizens interested in pursuing a PhD with us to explore [SECIHTI scholarships for postgraduate study abroad](https://www.secihti.mx/convocatoria_categoria/becas-al-extranjero/). We would be happy to discuss a project with you ahead of the next call.
+We currently have no funded PhD positions. If you have external funding or plan to apply for it, [email us](mailto:bullab@fzp.czu.cz) with a brief outline of your research interests and funding plans.
 
-If you have a project in mind, [email us](mailto:bullab@fzp.czu.cz) with a brief description of your research interests, experience and funding plans. We can discuss project fit and possible sources of support.
+- [SECIHTI scholarships for postgraduate study abroad](https://www.secihti.mx/convocatoria_categoria/becas-al-extranjero/) (Mexico)
+- [Fulbright student research grants in Czechia](https://fulbright.gov.cz/en/fulbright-scholarships/for-students/) (USA)
 
 ***
 
