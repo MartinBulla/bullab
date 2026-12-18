@@ -56,7 +56,3 @@ A lone parent must leave the eggs to feed. We compare how single parents schedul
 <div class="caption">
     Study sites for single-parent incubation, coloured by species.
 </div>
-
-#### ZOO EGG
-
-Martin Sládeček combines long-term records from zoos with measurements from egg loggers and cameras to help animal care teams fine-tune artificial incubation. He is developing an app for recording observations and software to guide keepers through incubation.
