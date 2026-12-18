@@ -10,7 +10,11 @@ layout: default
 
 <div class="post{% if page.collection == 'projects' %} project-page{% endif %}">
   <header class="post-header">
-    <h4 class="post-title">{{ page.title }}</h4>
+    {% if page.collection == 'projects' %}
+      <h1 class="post-title" data-toc-skip>{{ page.title }}</h1>
+    {% else %}
+      <h4 class="post-title">{{ page.title }}</h4>
+    {% endif %}
     <p class="post-description">{{ page.description }}</p>
   </header>
 

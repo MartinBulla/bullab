@@ -13,21 +13,51 @@
    }
 }
 
+.project-page .post-title {
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
 .project-page article h4 {
   border-top: 1px solid var(--global-divider-color);
   margin: 2rem 0 1rem;
   padding-top: 1rem;
   font-size: 1.3rem;
-  font-weight: 500;
+  font-weight: 400;
   line-height: 1.35;
 }
 
 .project-page article h5 {
   margin: 1.75rem 0 0.5rem;
+  font-size: 1.125rem;
   font-weight: 400;
   line-height: 1.35;
 }
 
 .project-page article h4 + h5 {
   margin-top: 0;
+}
+
+.project-page article h4:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.project-photo,
+.project-plot {
+  max-width: 44rem;
+  margin: 1.5rem auto;
+}
+
+.project-plot {
+  max-width: 35rem;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 0.3rem;
+}
+
+.project-plot .caption {
+  color: #444;
+  margin-bottom: 0;
 }
