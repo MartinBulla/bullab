@@ -1,12 +1,24 @@
 ---
 layout: page
 title: science on science
-description: How do scientists analyse data, test published claims and evaluate research proposals?
+description: SOS = Science on Science to Save Our Scientists
 img: assets/img/prof_pic_rect.jpg
-importance: 7
+importance: 0
 category: science
 ---
 
-What happens when different teams analyse the same data? We study how [analytical decisions affect estimates of biological effects](https://doi.org/10.1186/s12915-024-02101-x). We also revisit published claims, such as whether [zebra finch song reliably signals male quality](https://doi.org/10.32942/X2D324).
+We study how scientists draw conclusions from data and how funders decide which research to support. We revisit [published papers](https://doi.org/10.32942/X2D324) and compare [scientific approaches](https://doi.org/10.1186/s12915-024-02101-x) to see how well the evidence supports published claims.
 
-We study how funding agencies select research proposals. In our [PNAS study](https://doi.org/10.1073/pnas.2623433123), we asked how well grant scores distinguish proposals when so many receive nearly full marks.
+##### Do the data support the claim?
+
+Does a male zebra finch’s song reveal his quality? We revisited the evidence and found no support for the idea that song reliably signals male quality.
+
+##### Does it matter who analyses the data?
+
+Give different teams the same data and the same question. How similar are their answers? In a [many-analyst study](https://doi.org/10.32942/X2GG62), we examined how much estimates of biological effects varied across teams. Our [reanalysis of bird sampling in US cities](https://doi.org/10.32942/X2NS9V) illustrates how aggregating data can obscure trends over time.
+
+##### Can grant evaluation still distinguish scientific excellence?
+
+In 2025, nearly one in five proposals for Marie Skłodowska-Curie Postdoctoral Fellowships scored at least 95 out of 100. When so many proposals receive nearly full marks, how much can scores tell us about which ones to fund?
+
+Read our [PNAS paper](https://doi.org/10.1073/pnas.2623433123) or explore the [data and code](https://doi.org/10.5281/zenodo.23217944).
