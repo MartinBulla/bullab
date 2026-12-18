@@ -21,7 +21,11 @@ In 2025, nearly one in five proposals for Marie Skłodowska-Curie Postdoctoral F
 
 With the Institute for Replication (I4R), we are reanalysing studies of [early childhood interventions](https://www.i4replication.org/projects/a-large-scale-replication-initiative). Do the original data and code reproduce the reported results? Do the conclusions hold when we make different analytical choices?
 
-We also took part in I4R’s Forensic Games, investigating how AI can help researchers scrutinise published work. A related I4R study compared teams working without AI, teams assisted by AI and teams led by AI ([PNAS paper](https://doi.org/10.1073/pnas.2524747123), [preprint](https://hdl.handle.net/10419/308508)).
+##### Can AI help us check published research?
+
+In the first round of I4R’s study, researchers compared how well teams working without AI, teams assisted by AI and teams led by AI could reproduce published results ([PNAS paper](https://doi.org/10.1073/pnas.2524747123), [preprint](https://hdl.handle.net/10419/308508)). We took part in the second round. The manuscript has been submitted for publication.
+
+We also took part in I4R’s Forensic Games to explore how AI can help researchers scrutinise published work.
 
 #### What we’ve learned from revisiting published work
 
