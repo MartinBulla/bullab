@@ -13,8 +13,8 @@ The research vessel *Navicula* gave us access to the tidal flats where we caught
 
 <div class="project-photo">
   <div class="row">
-    <div class="col-sm-6">{% include figure.liquid path="assets/img/red-knot_NIOZ_04-navicula-low-tide.webp" alt="The research vessel Navicula on exposed tidal flats." class="img-fluid rounded" zoomable=true %}</div>
-    <div class="col-sm-6">{% include figure.liquid path="assets/img/red-knot_NIOZ_03-navicula-crew.webp" alt="The field team wading through shallow water beside Navicula." class="img-fluid rounded" zoomable=true %}</div>
+    <div class="col-sm">{% include figure.liquid path="assets/img/red-knot_NIOZ_04-navicula-low-tide.webp" alt="The research vessel Navicula on exposed tidal flats." class="img-fluid rounded" zoomable=true %}</div>
+    <div class="col-sm">{% include figure.liquid path="assets/img/red-knot_NIOZ_03-navicula-crew.webp" alt="The field team wading through shallow water beside Navicula." class="img-fluid rounded" zoomable=true %}</div>
   </div>
   <div class="caption">Navicula on the exposed flats and the field team wading alongside.</div>
 </div>
@@ -28,8 +28,8 @@ At the shorebird research facility of the [Royal Netherlands Institute for Sea R
 
 <div class="project-photo">
   <div class="row">
-    <div class="col-sm-6">{% include figure.liquid path="assets/img/red-knot_NIOZ_02-weighing.webp" alt="A Red Knot resting in a weighing tube on a digital scale." class="img-fluid rounded" zoomable=true %}</div>
-    <div class="col-sm-6">{% include figure.liquid path="assets/img/red-knot_NIOZ_01-tag.webp" alt="A small tag attached to the back of a Red Knot." class="img-fluid rounded" zoomable=true %}</div>
+    <div class="col-sm">{% include figure.liquid path="assets/img/red-knot_NIOZ_02-weighing.webp" alt="A Red Knot resting in a weighing tube on a digital scale." class="img-fluid rounded" zoomable=true %}</div>
+    <div class="col-sm">{% include figure.liquid path="assets/img/red-knot_NIOZ_01-tag.webp" alt="A small tag attached to the back of a Red Knot." class="img-fluid rounded" zoomable=true %}</div>
   </div>
   <div class="caption">Weighing a Red Knot and examining the tag on its back.</div>
 </div>
