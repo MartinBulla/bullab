@@ -10,11 +10,11 @@ category: science
 We survey birds at different elevations in the Orlické hory in Czechia and the Belianske Tatry and Vysoké Tatry in Slovakia, among other mountain ranges.
 
 <div class="project-photo">
-  <div class="row no-gutters">
-    <div class="col-6 col-md-3 p-1">{% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_02-valley.webp" alt="A green meadow opening onto a wooded valley." class="img-fluid rounded" zoomable=true %}</div>
-    <div class="col-6 col-md-3 p-1">{% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_03-woodland.webp" alt="Sunlight reaching the grassy floor of a deciduous woodland." class="img-fluid rounded" zoomable=true %}</div>
-    <div class="col-6 col-md-3 p-1">{% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_04-spruce.webp" alt="Young spruce trees and tall conifers on a mountain slope." class="img-fluid rounded" zoomable=true %}</div>
-    <div class="col-6 col-md-3 p-1">{% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_05-ridges.webp" alt="Forested ridges stretching towards the lowlands." class="img-fluid rounded" zoomable=true %}</div>
+  <div class="mountain-views">
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_02-valley.webp" alt="A green meadow opening onto a wooded valley." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_03-woodland.webp" alt="Sunlight reaching the grassy floor of a deciduous woodland." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_04-spruce.webp" alt="Young spruce trees and tall conifers on a mountain slope." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_05-ridges.webp" alt="Forested ridges stretching towards the lowlands." class="img-fluid rounded" zoomable=true %}
   </div>
   <div class="caption">From valley meadows to forested ridges in the Orlické hory, Czechia.</div>
 </div>
