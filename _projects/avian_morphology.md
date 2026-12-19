@@ -12,8 +12,8 @@ Two birds of similar size can have very different bills, wings and legs. What ca
 We measure birds in museum collections in Prague and Angola. By considering how closely species are related, we can ask whether birds with similar ways of life have independently evolved similar shapes.
 
 <div class="project-photo">
-  {% include figure.liquid path="assets/img/morphometry_Prague_01-collection.webp" alt="A researcher at a laptop examining mounted birds of different sizes." class="img-fluid rounded" zoomable=true %}
-  <div class="caption">Comparing specimens at the National Museum in Prague. Photograph by Martin Bulla.</div>
+  {% include figure.liquid path="assets/img/morphometry_Prague_01-collection.webp" alt="Peter entering measurements on a laptop beside mounted birds at the National Museum in Prague." class="img-fluid rounded" zoomable=true %}
+  <div class="caption">Peter entering data at the National Museum in Prague.</div>
 </div>
 
 We compare the lengths of bills, wings and legs both within and across species.
