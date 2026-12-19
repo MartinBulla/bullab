@@ -628,24 +628,20 @@ footer.sticky-bottom {
     filter: grayscale(100%);
   }
 
-  &.team-grid .team-inset,
   &.team-grid .team-landscape {
     object-fit: contain;
     background: #000;
   }
 
-  .team-inset {
-    padding: 6%;
-    filter: grayscale(100%) brightness(0.82);
+  .portrait-frame figure {
+    background: #000;
   }
 
-  .team-initials {
-    display: grid;
-    place-items: center;
-    background: #292929;
-    color: #ddd;
-    font-size: 3rem;
-    font-weight: 300;
+  &.team-grid .team-inset {
+    object-fit: contain;
+    padding: 20% 14%;
+    clip-path: circle(29.6% at center);
+    filter: grayscale(100%) brightness(0.82);
   }
 
   a {
