@@ -2,7 +2,7 @@
 layout: about
 title: home
 permalink: /
-subtitle: <a href='https://doi.org/10.1038/s41559-026-03208-w'>Biorhythms</a>, <a href='https://doi.org/10.64898/2026.08.04.742837'>macroecology &amp; evolution</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>, <a href='https://doi.org/10.1073/pnas.2623433123'>science on science</a>, <a href='https://github.com/MartinBulla'>open science</a>.
+subtitle: <a href='https://doi.org/10.1038/s41559-026-03208-w'>biorhythms</a>, <a href='https://doi.org/10.64898/2026.08.04.742837'>macroecology &amp; evolution</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>, <a href='https://doi.org/10.1073/pnas.2623433123'>science on science</a>, <a href='https://github.com/MartinBulla'>open science</a>.
 
 profile:
   align: right
