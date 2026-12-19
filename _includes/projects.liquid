@@ -1,9 +1,13 @@
 <div class="col">
   <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
-    <div class="card h-100 hoverable">
+    <div class="card h-100 hoverable{% if project.portrait == 'inset' %} portrait-frame{% endif %}">
       {% if project.img %}
         {% assign image_class = "card-img-top" %}
-        {% if project.portrait %}
+        {% if project.portrait == "inset" %}
+          {% assign image_class = "card-img-top team-portrait team-inset" %}
+        {% elsif project.portrait == "landscape" %}
+          {% assign image_class = "card-img-top team-landscape" %}
+        {% elsif project.portrait %}
           {% assign image_class = "card-img-top team-portrait" %}
         {% endif %}
         {%
