@@ -50,19 +50,12 @@ We aim to help you prepare for a scientific career and develop a thesis that cou
 
 Email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with **one PDF under 10 MB**. Put your motivation letter on page 1 and start your CV on page 2.
 
-Use the examples below, replacing `alex-novak` with your own first name and surname. For an advertised position, use the year and position code in the advert.
+Start with the position (`postdoc`, `phd`, `msc` for a master’s or `bsc` for a bachelor’s), followed by your first name and surname. For example, if Albert Einstein applied for a PhD, he would use:
 
-<div class="table-responsive" markdown="1">
+- **Email subject:** `phd_albert-einstein`
+- **PDF filename:** `phd_albert-einstein.pdf`
 
-| Application | Email subject | PDF filename |
-| --- | --- | --- |
-| Postdoc | `postdoc_alex-novak` | `postdoc_alex-novak.pdf` |
-| PhD | `phd_alex-novak` | `phd_alex-novak.pdf` |
-| Master’s | `ms_alex-novak` | `ms_alex-novak.pdf` |
-| Bachelor’s | `bc_alex-novak` | `bc_alex-novak.pdf` |
-| Advertised position | `2027_data-scientist_alex-novak` | `2027_data-scientist_alex-novak.pdf` |
-
-</div>
+For advertised positions, put the year before the position code given in the advert, e.g. `2027_data-scientist_albert-einstein` for the email subject and `2027_data-scientist_albert-einstein.pdf` for the file.
 
 **What to include**
 
