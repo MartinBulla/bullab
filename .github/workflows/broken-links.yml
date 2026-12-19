@@ -25,6 +25,7 @@ jobs:
       - name: Build the site under its GitHub Pages path
         run: |
           pip3 install --upgrade jupyter requests
+          mkdir -p "$RUNNER_TEMP/public/bullab"
           JEKYLL_ENV=production bundle exec jekyll build --destination "$RUNNER_TEMP/public/bullab"
       - name: Check page links and images
         run: python3 bin/check_site_links.py "$RUNNER_TEMP/public/bullab"
