@@ -19,7 +19,7 @@
          class = image_class %}
       {% endif %}
       <div class="card-body">
-        <h5 class="card-title">{{ project.title }}</h5>
+        <h5 class="card-title">{{ project.card_title | default: project.title }}</h5>
         <p class="card-text">{{ project.description }}</p>
         {% if project.photo_credit %}
           <small class="text-muted">Photo by {{ project.photo_credit }}</small>

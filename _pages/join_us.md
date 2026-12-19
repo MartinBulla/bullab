@@ -23,6 +23,8 @@ toc:
 
 We welcome postdocs with their own funding and are happy to develop a fellowship proposal with you. See [how to apply](#how-to-apply).
 
+Possible funding:
+
 - [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
 - CZU’s university-wide funding call. [Get in touch](mailto:bullab@fzp.czu.cz) to discuss eligibility and how your research could complement ours.
 
@@ -32,7 +34,7 @@ We welcome postdocs with their own funding and are happy to develop a fellowship
 
 We currently have no funded PhD positions. If you have external funding or plan to apply for it, see [how to apply](#how-to-apply).
 
-**Possible funding:**
+Possible funding:
 
 - [SECIHTI scholarships for postgraduate study abroad](https://www.secihti.mx/convocatoria_categoria/becas-al-extranjero/) (Mexico)
 - [Fulbright student research grants in Czechia](https://fulbright.gov.cz/en/fulbright-scholarships/for-students/) (USA)
