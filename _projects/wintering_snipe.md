@@ -22,5 +22,3 @@ In Orlické Záhoří, Czechia, we combine GPS tracking with field observations 
 </div>
 
 We also monitor breeding birds at our [constant-effort ringing site]({{ "/projects/constant_effort_ringing/" | relative_url }}) in Orlické Záhoří.
-
-*Photographs by Martin Bulla.*
