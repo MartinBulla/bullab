@@ -48,16 +48,13 @@ We aim to help you prepare for a scientific career and develop a thesis that cou
 ##### how to apply
 {: #how-to-apply }
 
-Email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with **one PDF under 10 MB**. Put your motivation letter on page 1 and start your CV on page 2.
+Email **one PDF under 10 MB** to [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz).
 
-Start with the position (`postdoc`, `phd`, `msc` for a master’s or `bsc` for a bachelor’s), followed by your first name and surname. For example, if Albert Einstein applied for a PhD, he would use:
+Start both the PDF filename and the email subject with the position (`postdoc`, `phd`, `msc` for a master’s or `bsc` for a bachelor’s), followed by your first name and surname, e.g. `phd_albert-einstein`.
 
-- **Email subject:** `phd_albert-einstein`
-- **PDF filename:** `phd_albert-einstein.pdf`
+**For advertised positions**, put the year before the position code given in the advert, e.g. `2027_data-scientist_albert-einstein`.
 
-For advertised positions, put the year before the position code given in the advert, e.g. `2027_data-scientist_albert-einstein` for the email subject and `2027_data-scientist_albert-einstein.pdf` for the file.
-
-**What to include**
+**What to include** (in this order)
 
 - **Motivation letter** (up to 1 page and 550 words). Describe your research interests and how they fit with **bullab**. For PhD and postdoctoral applications, outline your funding plans.
 - **CV** (up to 2 pages). Include relevant work and field experience, selected publications and other contributions such as code, websites, apps, teaching or invited talks.
