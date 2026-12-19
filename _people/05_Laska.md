@@ -3,6 +3,7 @@ layout: page
 title: Laska
 description: lab mascot
 img: assets/img/Laska_03.png
+portrait: landscape
 importance: 6
 category: current members
 ---

@@ -618,10 +618,34 @@ footer.sticky-bottom {
 // Projects
 
 .projects {
-  .team-portrait {
+  &.team-grid .card-img-top {
     aspect-ratio: 5 / 7;
+    height: auto;
     object-fit: cover;
+  }
+
+  .team-portrait {
     filter: grayscale(100%);
+  }
+
+  &.team-grid .team-inset,
+  &.team-grid .team-landscape {
+    object-fit: contain;
+    background: #000;
+  }
+
+  .team-inset {
+    padding: 6%;
+    filter: grayscale(100%) brightness(0.82);
+  }
+
+  .team-initials {
+    display: grid;
+    place-items: center;
+    background: #292929;
+    color: #ddd;
+    font-size: 3rem;
+    font-weight: 300;
   }
 
   a {

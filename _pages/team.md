@@ -14,7 +14,7 @@ toc:
 ---
 
 <!-- pages/people.md -->
-<div class="projects">
+<div class="projects team-grid">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->
   {% for category in page.display_categories %}
