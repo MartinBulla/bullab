@@ -1,7 +1,7 @@
 ---
 layout: page
 title: science on science
-description: How do scientists test published claims and decide which research to fund?
+description: how do scientists test published claims and decide which research to fund?
 img: assets/img/prof_pic_rect.jpg
 importance: 1
 category: science

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: shorebird incubation
-description: How do shorebirds divide the work of keeping their eggs warm?
+description: how do shorebirds divide the work of keeping their eggs warm?
 img: assets/img/sesa_inc.jpg
 importance: 4
 category: science
