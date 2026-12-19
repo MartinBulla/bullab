@@ -1,0 +1,12 @@
+# Add entries newest first. Keep the two-digit month in YYYY-MM.
+- month: "2026-12"
+  image: assets/img/publication_preview/Bulla_et_al_2026_PNAS.webp
+  summary: "In 2025, nearly one in five applications for a Marie Skłodowska-Curie Postdoctoral Fellowship scored at least 95 out of 100. How well can reviewers distinguish between proposals at the top?"
+  link: https://doi.org/10.1073/pnas.2623433123
+  label: Read the PNAS study
+
+- month: "2026-12"
+  image: assets/img/publication_preview/Brlik_et_al_2026_NatEcolEvol.webp
+  summary: "If a bird sets off early on migration, does it stay ahead for the rest of the year? Our study of migration timing made the cover of Nature Ecology & Evolution."
+  link: https://doi.org/10.1038/s41559-026-03208-w
+  label: Read the migration study
