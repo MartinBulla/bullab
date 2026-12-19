@@ -1,6 +1,7 @@
 ---
 layout: page
 title: José A. Alves
+card_title: "José<br>A.&nbsp;Alves"
 description: researcher
 img: assets/img/team_Jose-Alves-BOU.jpg
 portrait: true
