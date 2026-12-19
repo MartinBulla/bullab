@@ -10,13 +10,13 @@ category: science
 We survey birds at different elevations in the Orlické hory in Czechia and the Belianske Tatry and Vysoké Tatry in Slovakia, among other mountain ranges.
 
 <div class="project-photo">
-  {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_01-meadow.webp" alt="A stream and sunlit meadow at the edge of woodland in the Orlické hory." class="img-fluid rounded" zoomable=true %}
-  <div class="caption">A spring morning in the Orlické hory, Czechia.</div>
-</div>
-
-<div class="project-photo">
-  {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_02-zahori.webp" alt="A green meadow bordered by trees and forested slopes in Orlické Záhoří." class="img-fluid rounded" zoomable=true %}
-  <div class="caption">Looking across the meadows of Orlické Záhoří towards the forested slopes.</div>
+  <div class="mountain-views">
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_02-valley.webp" alt="A green meadow opening onto a wooded valley." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_03-woodland.webp" alt="Sunlight reaching the grassy floor of a deciduous woodland." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_04-spruce.webp" alt="Young spruce trees and tall conifers on a mountain slope." class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_05-ridges.webp" alt="Forested ridges stretching towards the lowlands." class="img-fluid rounded" zoomable=true %}
+  </div>
+  <div class="caption">From valley meadows to forested ridges in the Orlické hory, Czechia.</div>
 </div>
 
 By using the same methods across sites, we can ask whether a species found near the summit of one mountain also occurs much lower on another.
@@ -27,5 +27,3 @@ By using the same methods across sites, we can ask whether a species found near 
 </div>
 
 Our surveys also contribute to Ben Freeman’s [Mountain Bird Network](https://benjamingfreeman.com/mountainbirdnetwork), a global effort to understand how mountain birds respond to climate change. Repeating these surveys will allow us to track shifts in where species occur over time.
-
-*Photographs by Martin Bulla.*

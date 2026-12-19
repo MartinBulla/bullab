@@ -20,8 +20,8 @@ The research vessel *Navicula* gave us access to the tidal flats where we caught
 </div>
 
 <div class="project-photo">
-  {% include figure.liquid path="assets/img/red-knot_NIOZ_05-fieldwork.webp" alt="Martin Bulla holding a Red Knot beside a colleague at the workbench." class="img-fluid rounded" zoomable=true %}
-  <div class="caption">Martin Bulla with a Red Knot (<i>Calidris canutus</i>) during fieldwork.</div>
+  {% include figure.liquid path="assets/img/red-knot_NIOZ_05-fieldwork.webp" alt="Martin holding a Red Knot beside a colleague at the workbench." class="img-fluid rounded" zoomable=true %}
+  <div class="caption">Martin with a Red Knot (<i>Calidris canutus</i>) during fieldwork.</div>
 </div>
 
 At the shorebird research facility of the [Royal Netherlands Institute for Sea Research (NIOZ)](https://www.nioz.nl/en), we monitored the birds individually in indoor aviaries. We kept the light dim and the temperature constant, removing daily changes in light and temperature as well as cues from other birds.
@@ -35,5 +35,3 @@ At the shorebird research facility of the [Royal Netherlands Institute for Sea R
 </div>
 
 By tracking when each bird became active over successive days, we could estimate the length of its internal cycle. As part of her PhD, Ankitha Jayanth will analyse these activity records and publish the findings.
-
-*Photographs by Martin Bulla.*
