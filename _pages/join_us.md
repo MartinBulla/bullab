@@ -21,7 +21,7 @@ toc:
 
 ##### postdoctoral opportunities
 
-We welcome postdocs with their own funding and are happy to develop a fellowship proposal with you. [See how to apply](#how-to-apply).
+We welcome postdocs with their own funding and are happy to develop a fellowship proposal with you. See [how to apply](#how-to-apply).
 
 - [Marie Skłodowska-Curie Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)
 - CZU’s university-wide funding call. [Get in touch](mailto:bullab@fzp.czu.cz) to discuss eligibility and how your research could complement ours.
@@ -30,7 +30,9 @@ We welcome postdocs with their own funding and are happy to develop a fellowship
 
 ##### PhD opportunities
 
-We currently have no funded PhD positions. If you have external funding or plan to apply for it, [see how to apply](#how-to-apply).
+We currently have no funded PhD positions. If you have external funding or plan to apply for it, see [how to apply](#how-to-apply).
+
+**Possible funding:**
 
 - [SECIHTI scholarships for postgraduate study abroad](https://www.secihti.mx/convocatoria_categoria/becas-al-extranjero/) (Mexico)
 - [Fulbright student research grants in Czechia](https://fulbright.gov.cz/en/fulbright-scholarships/for-students/) (USA)
@@ -39,20 +41,20 @@ We currently have no funded PhD positions. If you have external funding or plan 
 
 ##### master’s and bachelor’s theses
 
-We aim to help you prepare for a scientific career and develop a thesis that could lead to a publication. [See how to apply](#how-to-apply).
+We aim to help you prepare for a scientific career and develop a thesis that could lead to a publication. See [how to apply](#how-to-apply).
 
 ***
 
 ##### how to apply
 {: #how-to-apply }
 
-Email [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz) with **one PDF under 10 MB**. Use the same name for the email subject and the PDF, adding `.pdf` to the filename.
+Email **one PDF under 10 MB** to [bullab@fzp.czu.cz](mailto:bullab@fzp.czu.cz).
 
-For **unsolicited applications**, use `postdoc_name-surname`, `phd_name-surname`, `ms_name-surname` (master’s) or `bc_name-surname` (bachelor’s). Replace `name-surname` with your own name.
+Start both the PDF filename and the email subject with the position (`postdoc`, `phd`, `msc` for a master’s or `bsc` for a bachelor’s), followed by your first name and surname, e.g. `phd_albert-einstein`.
 
-For **advertised positions**, use the year and position code given in the advert, for example `2027_data-scientist_name-surname`.
+**For advertised positions**, put the year before the position code given in the advert, e.g. `2027_data-scientist_albert-einstein`.
 
-Include the following in your PDF.
+**What to include** (in this order)
 
 - **Motivation letter** (up to 1 page and 550 words). Describe your research interests and how they fit with **bullab**. For PhD and postdoctoral applications, outline your funding plans.
 - **CV** (up to 2 pages). Include relevant work and field experience, selected publications and other contributions such as code, websites, apps, teaching or invited talks.
