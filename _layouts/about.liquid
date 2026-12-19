@@ -42,7 +42,7 @@ layout: default
 
     {% if page.announcements.enabled and site.data.lab_news.size > 0 %}
       <section class="lab-bulletin mt-5" aria-labelledby="latest-news">
-        <h2 class="text-right" id="latest-news">bullab bulletin</h2>
+        <h2 class="text-right" id="latest-news">what’s new</h2>
         {% for item in site.data.lab_news %}
           <div class="bulletin-entry">
             <img src="{{ item.image | relative_url }}" alt="" class="img-fluid rounded" loading="lazy">
