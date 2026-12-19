@@ -14,6 +14,11 @@ We survey birds at different elevations in the Orlické hory in Czechia and the 
   <div class="caption">A spring morning in the Orlické hory, Czechia.</div>
 </div>
 
+<div class="project-photo">
+  {% include figure.liquid path="assets/img/mountain-bird_Orlicke-hory_02-zahori.webp" alt="A green meadow bordered by trees and forested slopes in Orlické Záhoří." class="img-fluid rounded" zoomable=true %}
+  <div class="caption">Looking across the meadows of Orlické Záhoří towards the forested slopes.</div>
+</div>
+
 By using the same methods across sites, we can ask whether a species found near the summit of one mountain also occurs much lower on another.
 
 <div class="project-photo">
@@ -22,3 +27,5 @@ By using the same methods across sites, we can ask whether a species found near 
 </div>
 
 Our surveys also contribute to Ben Freeman’s [Mountain Bird Network](https://benjamingfreeman.com/mountainbirdnetwork), a global effort to understand how mountain birds respond to climate change. Repeating these surveys will allow us to track shifts in where species occur over time.
+
+*Photographs by Martin Bulla.*
