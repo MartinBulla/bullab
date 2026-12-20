@@ -88,6 +88,12 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Check homepage logo after CSS cleanup
+        run: |
+          grep -q 'bullab-logo' _site/index.html
+          for mode in multiply screen; do
+            grep -Eq "\\.bullab-logo[^{]*\\{[^}]*mix-blend-mode: *$mode" _site/assets/css/main.css
+          done
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4

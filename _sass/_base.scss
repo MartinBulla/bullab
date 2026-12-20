@@ -207,13 +207,12 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-.profile img[src*="BullaB_logo_black.png"] {
-  box-shadow: none !important;
+.profile .bullab-logo {
   filter: contrast(1.15) invert(1);
   mix-blend-mode: multiply;
 }
 
-html[data-theme="dark"] .profile img[src*="BullaB_logo_black.png"] {
+html[data-theme="dark"] .profile .bullab-logo {
   filter: contrast(1.15);
   mix-blend-mode: screen;
 }
