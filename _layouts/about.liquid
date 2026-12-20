@@ -53,6 +53,10 @@ layout: default
               <p class="mb-0">
                 {{ item.summary | escape }}
                 <a href="{{ item.link | escape }}">{{ item.label | escape }}</a>
+                {% if item.related_link and item.related_label %}
+                  <span aria-hidden="true"> · </span>
+                  <a href="{{ item.related_link | escape }}">{{ item.related_label | escape }}</a>
+                {% endif %}
               </p>
             </div>
           </div>
