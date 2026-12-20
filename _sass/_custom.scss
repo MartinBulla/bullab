@@ -90,3 +90,25 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.lab-bulletin .bulletin-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 16%) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.32);
+}
+
+.lab-bulletin img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 575px) {
+  .lab-bulletin .bulletin-entry {
+    grid-template-columns: 23% minmax(0, 1fr);
+    gap: 0.875rem;
+  }
+}

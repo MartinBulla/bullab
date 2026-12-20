@@ -2,7 +2,7 @@
 layout: about
 title: home
 permalink: /
-subtitle: <a href='https://doi.org/10.1038/s41559-026-03208-w'>Biorhythms</a>, <a href='https://doi.org/10.64898/2026.08.04.742837'>macroecology &amp; evolution</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>, <a href='https://doi.org/10.1073/pnas.2623433123'>science on science</a>, <a href='https://github.com/MartinBulla'>open science</a>.
+subtitle: <a href='https://doi.org/10.1038/s41559-026-03208-w'>biorhythms</a>, <a href='https://doi.org/10.64898/2026.08.04.742837'>macroecology &amp; evolution</a>, <a href='https://www.youtube.com/channel/UCP8ITIDaFZHW68z7KaTyDew'>shorebirds</a>, <a href='https://doi.org/10.1073/pnas.2623433123'>science on science</a>, <a href='https://github.com/MartinBulla'>open science</a>.
 
 profile:
   align: right
@@ -11,9 +11,7 @@ profile:
   more_info: >
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 

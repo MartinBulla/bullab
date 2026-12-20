@@ -40,12 +40,22 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
-    <!-- News -->
-    {% if page.news and site.announcements.enabled %}
-      <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
-      </h2>
-      {% include news.liquid limit=true %}
+    {% if page.announcements.enabled and site.data.lab_news.size > 0 %}
+      <section class="lab-bulletin mt-5" aria-labelledby="latest-news">
+        <h2 class="text-right" id="latest-news">what’s new</h2>
+        {% for item in site.data.lab_news %}
+          <div class="bulletin-entry">
+            <img src="{{ item.image | relative_url }}" alt="" class="img-fluid rounded" loading="lazy">
+            <div>
+              <time class="small" datetime="{{ item.month }}">{{ item.month | append: '-01' | date: '%b %Y' }}</time>
+              <p class="mb-0">
+                {{ item.summary | escape }}
+                <a href="{{ item.link | escape }}">{{ item.label | escape }}</a>
+              </p>
+            </div>
+          </div>
+        {% endfor %}
+      </section>
     {% endif %}
 
     <!-- Latest posts -->
