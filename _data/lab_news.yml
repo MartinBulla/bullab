@@ -6,7 +6,15 @@
   label: Read the PNAS study
 
 - month: "2026-12"
+  image: assets/img/publication_preview/Mikula_et_al_2026_ConBiol.webp
+  summary: "If a bird lets you get close, is it doing well? In Conservation Biology, we explain why we also need to know whether animals survive and reproduce around people."
+  link: https://doi.org/10.1111/cobi.70432
+  label: Read paper
+
+- month: "2026-12"
   image: assets/img/publication_preview/Brlik_et_al_2026_NatEcolEvol.webp
   summary: "If a bird sets off early on migration, does it stay ahead for the rest of the year? Our study of migration timing made the cover of Nature Ecology & Evolution."
   link: https://doi.org/10.1038/s41559-026-03208-w
-  label: Read the migration study
+  label: Read paper
+  related_link: https://doi.org/10.1038/s41559-026-03268-y
+  related_label: Read editorial
