@@ -18,3 +18,23 @@
   label: Read paper
   related_link: https://doi.org/10.1038/s41559-026-03268-y
   related_label: Read editorial
+
+- month: "2026-10"
+  image: assets/img/publication_preview/Mikula_2026_Nature.webp
+  summary: "What are we missing in conservation? Peter argues that conservation planning should account for when animals are active and that biodiversity monitoring should capture how they behave."
+  link: https://doi.org/10.1038/d41586-026-03354-y
+  label: Read Nature
+  related_link: https://doi.org/10.1126/science.aej9284
+  related_label: Read Science
+
+- month: "2026-08"
+  image: assets/img/publication_preview/Bulla_et_al_2026_bioRxiv.webp
+  summary: "Where do birds sing the most complex songs? We analysed songs from 4,940 species, covering 83% of the world’s passerines."
+  link: https://doi.org/10.64898/2026.08.04.742837
+  label: Read preprint
+
+- month: "2026-02"
+  image: assets/img/publication_preview/Morelli_et_al_2026_PeopleNature.webp
+  summary: "Does it matter who approaches a bird? Across five European countries, urban birds fled sooner when approached by women than by men. Why remains a mystery."
+  link: https://doi.org/10.1002/pan3.70226
+  label: Read paper
